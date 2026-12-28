@@ -1,0 +1,1 @@
+const t=document.querySelector('.toggle'),n=document.querySelector('nav');if(t&&n){t.addEventListener('click',()=>n.classList.toggle('open'));}
